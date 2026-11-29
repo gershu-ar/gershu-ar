@@ -1,11 +1,14 @@
 # 🎨 Qwen / Krea 2 on ComfyUI
 ### *The Totally Unrequested Prompting Guide*
----
+
 **Prompting and rendering with NSFW & SFW Krea 2 Turbo model checkpoints**<br>
 `text 2 image` *for the purist prompter*  
 
-⚙️ `RATED PG16` — *Contains **mild language** - This article DOES NOT contain adult images nor sexual references of any kind*
+---
 
+🔞 **18+ / PARENTAL GUIDANCE** — The tools detailed in this guide are unrestricted.<br>No one under 18 should access or use them without direct, responsible adult supervision.
+
+---
 
 
 ##### This guide is being 97% human-written by a non-English language native (sorry for destroying your language), with 3% AI assistance (Gemini + Copilot), mostly on markdown adherence, one graphic and English spell check.  It is updated regularely.
@@ -345,13 +348,26 @@ Your prompt is the WHAT. The model is the DO.
 
 > A suggestion to *catch an idea*: start with a free-flowing draft; Windows Notepad works wonderfully for quickly getting thoughts down. Creativity doesn't ring the bell all the time, so when it knocks, answer the door. Once the draft of your idea is done, don't be afraid to use LLMs to help you expand it, clean it up, and format it so it can be fed directly into the positive prompt.  
 
-**And a word of warning**: Most LLMs do not fully understand how to prompt for Qwen / Krea 2. Their training revolves around Stable Diffusion, mostly tied to SD/SDXL paradigms. Krea goes in a completely different direction. Copilot (ChatGPT 5.6 Sol) and Gemini (Gemini 3.8-thinking) defaults tilt toward SDXL prompting, though they can handle Krea once instructed to build a single positive prompt while ignoring vague, generalized SDXL-style tag stuffing. As of now, you still have to steer flagship LLMs with explicit system instructions or a recurring `AGENTS.md` for them to do their job properly. I haven't tested Gemini 4 Argon yet, but *the fruit rarely falls far from the tree*; it'll be interesting to test once the paywall drops.
+------------
 
-> As for local LLMs, they're usually outdated and trained on data older than Krea 2 itself; "Test and see", as they say. If you find an open-weights model that properly understands Krea 2 prompting out of the box, [let me know](https://github.com/gershu-ar/gershu-ar/discussions "let me know").
+**MARGIN NOTE**<br><br>
+**On getting LLM/AI prompting assistance** (updated NOV/2026)<br>
+Most previous-generation LLMs do not fully understand how to prompt for Qwen / Krea 2. Their training revolves around **Stable Diffusion**, mostly tied to SD/SDXL paradigms, whereas Krea 2 goes in a completely different direction. By default, Copilot (`ChatGPT 5.6 Sol`) and Gemini (`3.8-thinking`) lean toward SDXL prompting, though they can handle Krea once instructed to build a single positive prompt without vague, generalized SDXL-style tag stuffing.
 
-Even so, there's no *universal way* for prompting on Qwen / Krea 2 and what it really matters is for the prompt to **make sense**.
+Remarkably, Gemini `4 Hydrogen` shows a much stronger technical understanding of Krea 2 Turbo and provides excellent prompting assistance using the blocks/tags technique. Tests with `4 Hydrogen` include using a Skill/`agents.md` to supplement and guide the model.
 
-Prompt can be short and on the spot or extensive and dedicated.  Beauty of Krea 2 is how is able to handle complexity with the same ease as a casual request.
+It is safe to assume that `4 Argon` and `4 Neon` -since all three are `4 Carbon` distillations- *should* also deliver good results, have access to models though testing is still pending.
+
+In the local LLM arena, the only model tested was Qwen `3.5 35B A3B Q4_K_M` (a 23 GB monster trained for tool use, including the 128k context required for *proper* reasoning), running on [LM Studio](https://lmstudio.ai/download "LM Studio") with an `agents.md` tailored for Krea 2 Turbo prompting. Prompting assistance results have been outstanding since Qwen *reasons* like Qwen.  The expected Qwen-sequences there ;)
+
+As of now, you still have to steer flagship LLMs with explicit system instructions or a recurring `AGENTS.md` for them to do their job properly. I haven't tested Gemini `4 Argon` yet, but *the fruit rarely falls far from the tree*; it'll be interesting to test once the paywall drops or becomes available on our tier for those of us paying for a cheap room in a Google Workspace *Stalag*.
+
+------------
+
+
+There's no *universal way* for prompting on Qwen / Krea 2 but all the suggested methods on this guide do provide effective results.  If the prompt **makes sense, Krea 2 will make sense**.
+
+Prompt can be short and on the spot or extensive and detailed.  Beauty of Krea 2 is how is able to handle complexity with the same ease as a casual request.
 
     Subject: 45-years-old man.
 Is the same as:
