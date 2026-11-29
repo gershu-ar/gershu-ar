@@ -1,7 +1,7 @@
 # 🎨 Qwen / Krea 2 on ComfyUI
 ### *The Totally Unrequested Prompting Guide*
 ---
-**Prompting and rendering with NSFW & SFW Krea 2 model checkpoints**<br>
+**Prompting and rendering with NSFW & SFW Krea 2 Turbo model checkpoints**<br>
 `text 2 image` *for the purist prompter*  
 
 ⚙️ `RATED PG16` — *Contains **mild language** - This article DOES NOT contain adult images nor sexual references of any kind*
@@ -23,12 +23,10 @@
 2. [Bootcamp](#bootcamp)<br>
 2.1. [QWEN/Krea 2 vs SDXL](#qwenkrea-2-vs-sdxl)<br>
 2.2. [Prompting on Qwen](#prompting-on-qwen)<br>
-2.2.1. [Structure, structure, structure](#structure-structure-structure)<br>
-2.2.2. [One -or a few- words to rule them all](#one-or-a-few-words-to-rule-them-all)<br>
 2.3. [Remember](#remember)<br>
 2.3.1. [Faceoff](#faceoff)<br>
 2.4. [Every great lie has a lot of detail](#every-great-lie-has-a-lot-of-detail)<br>
-2.5. [Mark Twain yourself thru Qwen](#mark-twain-yourself-thru-qwen)<br>
+2.5. [Mark Twain yourself](#mark-twain-yourself)<br>
 3. [NSWF vs SFW](#nswf-vs-sfw)<br>
 4. [Melting faces, water droplets and artifacts](#melting-faces-water-droplets-and-artifacts)<br>
 5. [Don'T be so Negative: try to see the Light](#dont-be-so-negative-try-to-see-the-light)<br>
@@ -494,12 +492,14 @@ Keep in mind the software you're using and the cache's circuit/purges. Instant r
 
 👆 [Back to index](#the-big-old-index)
 <br><br>
-#### MARK TWAIN YOURSELF THRU QWEN
+#### MARK TWAIN YOURSELF
+
+In between getting proper rendered text while working with SDXL and winning the lottery, winning the lottery is a sure thing.  Krea 2 is here to save the day.
 
 **TEXT**<br>
-One thing Qwen and Krea 2 are **EXCELLENT** at is text. **Wildly good at**.  On short text, that is.  Long text? That's a whole different chapter.
 
-Still, in between getting proper rendered text while working with SDXL and winning the lottery, winning the lottery is a sure thing.
+One thing Qwen and Krea 2 are **EXCELLENT** at is text. Wildly good at.  On short text, that is.  Long text? That's a whole different deal.
+
 
 Let's start with a simple setup by implementing two simple prompt modifications to the *Action*  block:
 
